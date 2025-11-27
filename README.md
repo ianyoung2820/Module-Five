@@ -6,7 +6,7 @@ The main program is `app.py`. When I run it, it connects to a local SQLite file 
 
 My purpose in writing this software was to practice how an actual application builds SQL commands, sends them to the database, receives results, and then uses those results in a useful way. I also wanted to get more comfortable with basic CRUD operations, joins between tables, and simple reporting using aggregate functions.
 
-[Software Demo Video](https://youtube.com/YOUR_LINK_HERE)
+[Software Demo Video](https://youtu.be/KVtitQoiy4A)
 
 # Relational Database
 
